@@ -1,0 +1,46 @@
+{
+  "name": "@disify/mcp",
+  "version": "0.1.1",
+  "mcpName": "com.disify/mcp",
+  "description": "Official Disify MCP server: check emails and domains for disposable providers from an AI agent",
+  "type": "module",
+  "bin": {
+    "disify-mcp": "src/cli.js"
+  },
+  "files": [
+    "src",
+    "server.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "keywords": [
+    "disify",
+    "mcp",
+    "model-context-protocol",
+    "disposable",
+    "email",
+    "validation",
+    "verification",
+    "tempmail"
+  ],
+  "author": "Disify <support@disify.com>",
+  "license": "MIT",
+  "homepage": "https://docs.disify.com/guide/mcp.html",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/citronkaste/disify-mcp.git"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "zod": "4.6.7"
+  }
+}

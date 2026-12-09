@@ -1,0 +1,31 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.disify/mcp",
+  "title": "Disify",
+  "description": "Check emails and domains for disposable providers with the official Disify API.",
+  "version": "0.1.1",
+  "websiteUrl": "https://docs.disify.com/guide/mcp.html",
+  "repository": {
+    "url": "https://github.com/citronkaste/disify-mcp",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "@disify/mcp",
+      "version": "0.1.1",
+      "runtimeHint": "npx",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "DISIFY_API_KEY",
+          "description": "Optional Disify API key, sent as X-Api-Key. Without it anonymous rate limits apply.",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
